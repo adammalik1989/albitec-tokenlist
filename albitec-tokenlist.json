@@ -1,0 +1,36 @@
+{
+  "name": "PT. Aqua Leafs Biotech Token List",
+  "timestamp": "2026-12-12T15:00:00+00:00",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {
+    "biotech": {
+      "name": "Biotech & Carbon Capture",
+      "description": "Tokens supporting microalgae photobioreactor and carbon capture initiatives."
+    }
+  },
+  "logoURI": "https://aqualeafsbiotech.com/assets/images/logo-albitec.png",
+  "keywords": [
+    "albitec",
+    "aqua leafs biotech",
+    "carbon capture",
+    "biotech",
+    "ethereum"
+  ],
+  "tokens": [
+    {
+      "chainId": 1,
+      "address": "0xC610715875f78c8C64Af10422613294475Aca706",
+      "name": "PT. Aqua Leafs Biotech",
+      "symbol": "ALBITec",
+      "decimals": 18,
+      "logoURI": "https://aqualeafsbiotech.com/assets/images/logo-albitec.png",
+      "tags": [
+        "biotech"
+      ]
+    }
+  ]
+}
